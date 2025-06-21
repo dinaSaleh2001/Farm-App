@@ -3,6 +3,7 @@ import 'package:farmapp/presentation/cubits/farm_cubit.dart';
 import 'package:farmapp/presentation/screens/NotificationsScreen.dart';
 import 'package:farmapp/presentation/screens/home/home_screen.dart';
 import 'package:farmapp/presentation/screens/prices/prices_screen.dart';
+import 'package:farmapp/presentation/screens/verification/enter_email_screen.dart';
 import 'package:farmapp/presentation/screens/verification/verify_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -55,7 +56,8 @@ class MainScreen extends StatefulWidget {
 class _MainScreenState extends State<MainScreen> {
   int _currentIndex = 0;
   final List<Widget> _screens = [
-    verify_screen(),
+    EnterEmailScreen(),
+    //VerifyScreen(),
     DailyPricesPage(),
     NotificationsScreen(),
     HomeScreen(),
