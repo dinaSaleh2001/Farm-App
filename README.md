@@ -38,8 +38,8 @@ lib/
 You need the [Flutter SDK](https://docs.flutter.dev/get-started/install) (Dart 3).
 
 ```bash
-git clone https://github.com/dinaSaleh2001/grad.git
-cd grad
+git clone https://github.com/dinaSaleh2001/Farm-App.git
+cd Farm-App
 flutter pub get
 flutter run
 ```
