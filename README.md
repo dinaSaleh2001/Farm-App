@@ -1,16 +1,52 @@
-# farmapp
+# 🐔 Farm App
 
-A new Flutter project.
+> A Flutter app, with an Arabic interface, that helps poultry farmers follow the state of their farm.
 
-## Getting Started
+## ✨ Features
 
-This project is a starting point for a Flutter application.
+* 🌡️ **Weather:** shows the current temperature and weather icon from the OpenWeather API.
+* 📈 **Flock health chart:** a line chart built from the health records returned by the farm backend.
+* 💰 **Daily prices:** tables for chicks, poultry, raw materials and feed. These use sample data for now.
+* ✉️ **Email verification:** requests a verification code from the backend and shows the result.
 
-A few resources to get you started if this is your first Flutter project:
+## 🚧 Status
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+This project is in progress. The notifications screen is still a placeholder, and the prices are not connected to an API yet.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Tech Stack
+
+* Flutter and Dart
+* Cubit (`flutter_bloc`) for state management
+* `http` and `dio` for REST APIs
+* `fl_chart` for charts
+* `flutter_screenutil` for responsive sizes
+
+## 📁 Project Structure
+
+```
+lib/
+├── core/utils/          # colors and constants
+├── presentation/
+│   ├── cubits/          # farm and verification state
+│   ├── screens/         # home, prices, verification, notifications
+│   └── widgets/         # reusable widgets
+└── main.dart
+```
+
+## 🚀 Getting Started
+
+You need the [Flutter SDK](https://docs.flutter.dev/get-started/install) (Dart 3).
+
+```bash
+git clone https://github.com/dinaSaleh2001/grad.git
+cd grad
+flutter pub get
+flutter run
+```
+
+## 👩‍💻 Developer
+
+**Dina Saleh**
+
+* GitHub: [dinaSaleh2001](https://github.com/dinaSaleh2001)
+* LinkedIn: [Dina Saleh](https://www.linkedin.com/in/dina-saleh-a815b8249/)
