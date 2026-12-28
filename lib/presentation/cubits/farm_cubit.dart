@@ -7,11 +7,14 @@ import 'dart:convert';
 
 //part 'farm_state.dart';
 
+/// Passed at build time, see "Getting Started" in the README.
+const String openWeatherApiKey = String.fromEnvironment('OPENWEATHER_API_KEY');
+
 class FarmCubit extends Cubit<FarmState> {
   FarmCubit() : super(FarmInitial());
 
   final String weatherUrl =
-      "https://api.openweathermap.org/data/2.5/weather?lat=30.0444&lon=31.2357&appid=e51f5e6afe1433a31b586d3cf1d50fb8&units=metric";
+      "https://api.openweathermap.org/data/2.5/weather?lat=30.0444&lon=31.2357&appid=$openWeatherApiKey&units=metric";
 
   Future<void> fetchFarmData() async {
     emit(FarmLoading());

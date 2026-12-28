@@ -35,14 +35,25 @@ lib/
 
 ## 🚀 Getting Started
 
-You need the [Flutter SDK](https://docs.flutter.dev/get-started/install) (Dart 3).
+You need the [Flutter SDK](https://docs.flutter.dev/get-started/install) (Dart 3) and a free API key from [OpenWeather](https://home.openweathermap.org/api_keys).
+
+1. Clone the project and install the packages:
 
 ```bash
 git clone https://github.com/dinaSaleh2001/Farm-App.git
 cd Farm-App
 flutter pub get
-flutter run
 ```
+
+2. Copy `env.example.json` to `env.json` and put your key in it. Git ignores `env.json`, so the key stays on your machine.
+
+3. Run the app with the key:
+
+```bash
+flutter run --dart-define-from-file=env.json
+```
+
+Use the same option with `flutter build`.
 
 ## 👩‍💻 Developer
 
